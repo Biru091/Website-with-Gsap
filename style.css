@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+body{
+    box-sizing: border-box;
+}
+
+
+nav{
+    display: flex;
+   align-items: center;
+   justify-content: space-between;
+    height: 80px;
+    width: 100%;
+}
+nav .icon{
+   display: flex;
+   gap:15px;
+   padding:0px 10px
+}
+.icon i{
+    font-size: 30px;
+    rotate:45deg;
+}
+.icon h1{
+    font-size: 25px;
+    font-weight: 400;
+
+}
+.navopt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 25px 30px;
+}
+.navopt h2{
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.navopt button{
+    border-radius: 5px;
+    border: 1px solid black;
+    background-color: transparent;
+    text-align: center;
+    padding: 4px 4px;
+    cursor: pointer;
+}
+.center{
+    display: flex;
+    height: 79vh;
+    width:100%
+}
+.center1{
+    
+    height: 100%;
+    width: 50%;
+    padding:50px 30px ;
+}
+.center2{
+    height: 100%;
+    width: 50%;
+    padding: 10px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.center1 h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 62px;
+    font-weight: 400;
+
+    
+}
+.center1 p{
+    font-size: 14px;
+    font-weight: 400px;
+    padding: 30px 0px;
+
+}
+.center1 button{
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: none;
+}
+.center2 img{
+    height: 70%;
+    right: 20px;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .navopt {
+        gap: 15px;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .navopt h2 {
+        font-size: 12px;
+    }
+
+    .center {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .center1,
+    .center2 {
+        width: 100%;
+        height: auto;
+    }
+
+    .center1 {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .center1 h2 {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .center1 p {
+        font-size: 14px;
+        padding: 20px 0;
+    }
+
+    .center2 {
+        position: relative;
+        min-height: 300px;
+        padding: 20px;
+    }
+
+    .center2 img {
+        position: static;
+        width: 100%;
+        height: auto;
+        max-width: 400px;
+        object-fit: contain;
+    }
+}
+
+.images{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+.images img{
+    width: 8%;
+    height: 8%;
+    object-fit: cover;
+}
+.text{
+    display: flex;
+    gap:20px;
+    width: 80%;
+    padding: 90px 70px;
+    align-items: center;
+    justify-content: center;
+}
+.text button{
+    background-color: rgb(20, 225, 34);
+    color: white;
+    padding: 10px 40px;
+    font-size: 25px;
+    border-radius: 10px;
+    border: none;
+}
+.text p{
+    font-size: 14px;
+    font-weight: 400;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:15px;
+    padding: 30px 65px;
+    align-items: center;
+    justify-content: space-between;
+}
+.elem{
+    display: flex;
+    height: 48%;
+    width: 48%;
+    border-radius: 17px;
+    border: 2px solid black;
+    border-bottom: 7px solid black;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 50%;
+    gap:30px;
+    padding: 10px 20px;
+}
+.content h1{
+    font-size: 30px;
+}
+.contentimg{
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+}
+.elem .contentimg img{
+    height: 215px;
+    width: 250px;
+    align-items: center;
+    object-fit: cover;
+}
+.content button{
+    
+    padding: 10px 50px;
+    width: min-content;
+    height: min-content;
+    background-color: rgb(73, 18, 193);
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
