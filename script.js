@@ -50,7 +50,6 @@ gsap.from(".text button",{
         trigger:".text button",
         start:"top 60%",
         end:"top 0%",
-        markers:true,
         scrub:2,
     }
 })
@@ -62,7 +61,6 @@ var tl2=gsap.timeline({
         scroller:"body",
         start:"top 50%",
         end:"top 0%",
-        markers:true,
             scrub:2,
 
     }
