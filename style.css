@@ -243,3 +243,72 @@ nav .icon{
     border: none;
     border-radius: 10px;
 }
+@media (max-width: 768px){
+
+    /* Company Logos */
+    .images{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .images img{
+        width: 80px;
+        height: auto;
+    }
+
+    /* Services Title */
+    .text{
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .text button{
+        font-size: 18px;
+        padding: 10px 25px;
+    }
+
+    /* Cards Container */
+    .container{
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .elem{
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .content{
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+
+    .content h1{
+        font-size: 24px;
+    }
+
+    .content button{
+        width: auto;
+    }
+
+    .contentimg{
+        width: 100%;
+        justify-content: center;
+        padding: 20px 0;
+    }
+
+    .elem .contentimg img{
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+    }
+}
